@@ -1,0 +1,13 @@
+package oops;
+
+public class Counter {
+	
+	int count;
+	
+	Counter()
+	{
+		count++;
+		System.out.println(count);
+	}
+
+}

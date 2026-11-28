@@ -277,3 +277,373 @@
 2026-11-16 02:02:02.817: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-11-16 02:02:02.817: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-11-16 03:35:20.853: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-16 17:21:55.324: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-16 17:21:55.324: [INFO] Profiles total count: 1
+2026-11-16 17:21:55.324: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-16T01:45:01.455Z
+2026-11-16 17:21:55.324: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-16 17:21:55.324: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-16T01:45:01.455Z
+2026-11-16 17:21:55.324: [INFO] OnDoneLoading sync enabled: 0
+2026-11-16 17:21:55.324: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-16 17:21:55.324: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-16 17:21:55.324: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-16 18:20:31.368: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-17 01:35:35.644: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-17 01:35:35.644: [INFO] Profiles total count: 1
+2026-11-17 01:35:35.644: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-16T18:20:30.844Z
+2026-11-17 01:35:35.644: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-17 01:35:35.644: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-16T18:20:30.844Z
+2026-11-17 01:35:35.644: [INFO] OnDoneLoading sync enabled: 0
+2026-11-17 01:35:35.644: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-17 01:35:35.644: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-17 01:35:35.644: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-17 01:50:16.736: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-17 02:13:32.444: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-17 02:13:32.444: [INFO] Profiles total count: 1
+2026-11-17 02:13:32.444: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-17T01:50:16.459Z
+2026-11-17 02:13:32.444: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-17 02:13:32.444: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-17T01:50:16.459Z
+2026-11-17 02:13:32.444: [INFO] OnDoneLoading sync enabled: 0
+2026-11-17 02:13:32.444: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-17 02:13:32.444: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-17 02:13:32.444: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-17 02:59:07.392: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-17 17:37:47.352: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-17 17:37:47.352: [INFO] Profiles total count: 1
+2026-11-17 17:37:47.352: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-17T01:50:16.459Z
+2026-11-17 17:37:47.352: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-17 17:37:47.352: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-17T01:50:16.459Z
+2026-11-17 17:37:47.352: [INFO] OnDoneLoading sync enabled: 0
+2026-11-17 17:37:47.352: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-17 17:37:47.352: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-17 17:37:47.352: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-17 18:32:23.515: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-18 01:40:28.357: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-18 01:40:28.358: [INFO] Profiles total count: 1
+2026-11-18 01:40:28.358: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-17T18:32:22.507Z
+2026-11-18 01:40:28.358: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-18 01:40:28.358: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-17T18:32:22.507Z
+2026-11-18 01:40:28.358: [INFO] OnDoneLoading sync enabled: 0
+2026-11-18 01:40:28.358: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-18 01:40:28.358: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-18 01:40:28.358: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-18 01:40:39.080: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-18 02:30:57.581: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-18 02:30:57.581: [INFO] Profiles total count: 1
+2026-11-18 02:30:57.581: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-18T01:40:38.795Z
+2026-11-18 02:30:57.581: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-18 02:30:57.581: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-18T01:40:38.795Z
+2026-11-18 02:30:57.581: [INFO] OnDoneLoading sync enabled: 0
+2026-11-18 02:30:57.581: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-18 02:30:57.581: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-18 02:30:57.581: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-18 02:31:03.986: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-18 02:33:21.751: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-18 02:33:21.751: [INFO] Profiles total count: 1
+2026-11-18 02:33:21.751: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-18T01:40:38.795Z
+2026-11-18 02:33:21.751: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-18 02:33:21.751: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-18T01:40:38.795Z
+2026-11-18 02:33:21.751: [INFO] OnDoneLoading sync enabled: 0
+2026-11-18 02:33:21.751: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-18 02:33:21.751: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-18 02:33:21.751: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-18 02:33:24.171: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-18 02:55:55.704: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-18 02:55:55.704: [INFO] Profiles total count: 1
+2026-11-18 02:55:55.704: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-18T01:40:38.795Z
+2026-11-18 02:55:55.704: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-18 02:55:55.704: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-18T01:40:38.795Z
+2026-11-18 02:55:55.704: [INFO] OnDoneLoading sync enabled: 0
+2026-11-18 02:55:55.704: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-18 02:55:55.704: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-18 02:55:55.704: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-18 02:56:07.950: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-18 02:57:02.247: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-18 02:57:02.247: [INFO] Profiles total count: 1
+2026-11-18 02:57:02.247: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-18T01:40:38.795Z
+2026-11-18 02:57:02.247: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-18 02:57:02.247: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-18T01:40:38.795Z
+2026-11-18 02:57:02.247: [INFO] OnDoneLoading sync enabled: 0
+2026-11-18 02:57:02.247: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-18 02:57:02.247: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-18 02:57:02.247: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-18 02:57:08.172: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-19 16:45:40.677: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-19 16:45:40.677: [INFO] Profiles total count: 1
+2026-11-19 16:45:40.677: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-18T01:40:38.795Z
+2026-11-19 16:45:40.677: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-19 16:45:40.677: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-18T01:40:38.795Z
+2026-11-19 16:45:40.677: [INFO] OnDoneLoading sync enabled: 0
+2026-11-19 16:45:40.677: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-19 16:45:40.677: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-19 16:45:40.677: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-19 17:36:39.977: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-20 01:46:44.132: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-20 01:46:44.132: [INFO] Profiles total count: 1
+2026-11-20 01:46:44.132: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-19T16:50:56.715Z
+2026-11-20 01:46:44.132: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-20 01:46:44.132: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-19T16:50:56.715Z
+2026-11-20 01:46:44.132: [INFO] OnDoneLoading sync enabled: 0
+2026-11-20 01:46:44.132: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-20 01:46:44.132: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-20 01:46:44.132: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-20 01:46:57.200: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-20 02:04:11.405: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-20 02:04:11.405: [INFO] Profiles total count: 1
+2026-11-20 02:04:11.405: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-20T01:46:56.934Z
+2026-11-20 02:04:11.405: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-20 02:04:11.405: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-20T01:46:56.934Z
+2026-11-20 02:04:11.405: [INFO] OnDoneLoading sync enabled: 0
+2026-11-20 02:04:11.405: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-20 02:04:11.405: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-20 02:04:11.405: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-20 02:06:56.386: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-20 02:23:30.517: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-20 02:23:30.517: [INFO] Profiles total count: 1
+2026-11-20 02:23:30.517: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-20T01:46:56.934Z
+2026-11-20 02:23:30.517: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-20 02:23:30.517: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-20T01:46:56.934Z
+2026-11-20 02:23:30.517: [INFO] OnDoneLoading sync enabled: 0
+2026-11-20 02:23:30.517: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-20 02:23:30.517: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-20 02:23:30.517: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-20 02:41:58.862: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-20 02:43:32.077: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-20 02:43:32.077: [INFO] Profiles total count: 1
+2026-11-20 02:43:32.077: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-20T01:46:56.934Z
+2026-11-20 02:43:32.077: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-20 02:43:32.077: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-20T01:46:56.934Z
+2026-11-20 02:43:32.077: [INFO] OnDoneLoading sync enabled: 0
+2026-11-20 02:43:32.077: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-20 02:43:32.077: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-20 02:43:32.077: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-20 02:54:44.031: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-20 02:55:37.587: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-20 02:55:37.587: [INFO] Profiles total count: 1
+2026-11-20 02:55:37.587: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-20T01:46:56.934Z
+2026-11-20 02:55:37.587: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-20 02:55:37.587: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-20T01:46:56.934Z
+2026-11-20 02:55:37.587: [INFO] OnDoneLoading sync enabled: 0
+2026-11-20 02:55:37.587: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-20 02:55:37.587: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-20 02:55:37.587: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-20 03:16:36.120: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-20 03:20:28.668: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-20 03:20:28.668: [INFO] Profiles total count: 1
+2026-11-20 03:20:28.668: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-20T01:46:56.934Z
+2026-11-20 03:20:28.668: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-20 03:20:28.668: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-20T01:46:56.934Z
+2026-11-20 03:20:28.668: [INFO] OnDoneLoading sync enabled: 0
+2026-11-20 03:20:28.668: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-20 03:20:28.668: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-20 03:20:28.668: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-20 03:47:42.104: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-22 13:59:36.678: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-22 13:59:36.678: [INFO] Profiles total count: 1
+2026-11-22 13:59:36.678: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-20T01:46:56.934Z
+2026-11-22 13:59:36.678: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-22 13:59:36.678: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-20T01:46:56.934Z
+2026-11-22 13:59:36.678: [INFO] OnDoneLoading sync enabled: 0
+2026-11-22 13:59:36.678: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-22 13:59:36.678: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-22 13:59:36.678: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-22 13:59:54.662: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-22 17:05:50.553: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-22 17:05:50.553: [INFO] Profiles total count: 1
+2026-11-22 17:05:50.553: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-22T13:59:54.370Z
+2026-11-22 17:05:50.553: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-22 17:05:50.553: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-22T13:59:54.370Z
+2026-11-22 17:05:50.553: [INFO] OnDoneLoading sync enabled: 0
+2026-11-22 17:05:50.553: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-22 17:05:50.553: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-22 17:05:50.553: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-22 18:42:17.888: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-23 01:40:39.972: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-23 01:40:39.972: [INFO] Profiles total count: 1
+2026-11-23 01:40:39.972: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-22T13:59:54.370Z
+2026-11-23 01:40:39.972: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-23 01:40:39.972: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-22T13:59:54.370Z
+2026-11-23 01:40:39.972: [INFO] OnDoneLoading sync enabled: 0
+2026-11-23 01:40:39.972: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-23 01:40:39.972: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-23 01:40:39.972: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-23 01:43:39.492: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-23 01:57:03.527: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-23 01:57:03.527: [INFO] Profiles total count: 1
+2026-11-23 01:57:03.527: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-23T01:43:39.166Z
+2026-11-23 01:57:03.527: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-23 01:57:03.527: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-23T01:43:39.166Z
+2026-11-23 01:57:03.527: [INFO] OnDoneLoading sync enabled: 0
+2026-11-23 01:57:03.527: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-23 01:57:03.527: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-23 01:57:03.527: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-23 01:57:46.807: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-23 01:58:18.393: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-23 01:58:18.393: [INFO] Profiles total count: 1
+2026-11-23 01:58:18.393: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-23T01:43:39.166Z
+2026-11-23 01:58:18.393: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-23 01:58:18.393: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-23T01:43:39.166Z
+2026-11-23 01:58:18.393: [INFO] OnDoneLoading sync enabled: 0
+2026-11-23 01:58:18.393: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-23 01:58:18.393: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-23 01:58:18.393: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-23 03:34:15.632: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-24 01:40:41.866: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-24 01:40:41.866: [INFO] Profiles total count: 1
+2026-11-24 01:40:41.866: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-23T01:43:39.166Z
+2026-11-24 01:40:41.866: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-24 01:40:41.866: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-23T01:43:39.166Z
+2026-11-24 01:40:41.866: [INFO] OnDoneLoading sync enabled: 0
+2026-11-24 01:40:41.866: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-24 01:40:41.866: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-24 01:40:41.866: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-24 01:44:41.565: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-24 02:15:15.417: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-24 02:15:15.417: [INFO] Profiles total count: 1
+2026-11-24 02:15:15.417: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-24T01:44:41.240Z
+2026-11-24 02:15:15.417: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-24 02:15:15.417: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-24T01:44:41.240Z
+2026-11-24 02:15:15.417: [INFO] OnDoneLoading sync enabled: 0
+2026-11-24 02:15:15.417: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-24 02:15:15.417: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-24 02:15:15.417: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-24 03:30:16.953: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-24 13:53:32.228: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-24 13:53:32.228: [INFO] Profiles total count: 1
+2026-11-24 13:53:32.228: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-24T01:44:41.240Z
+2026-11-24 13:53:32.229: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-24 13:53:32.229: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-24T01:44:41.240Z
+2026-11-24 13:53:32.229: [INFO] OnDoneLoading sync enabled: 0
+2026-11-24 13:53:32.229: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-24 13:53:32.229: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-24 13:53:32.229: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-24 13:53:43.748: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-24 14:14:14.127: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-24 14:14:14.127: [INFO] Profiles total count: 1
+2026-11-24 14:14:14.127: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-24T13:53:42.502Z
+2026-11-24 14:14:14.127: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-24 14:14:14.127: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-24T13:53:42.502Z
+2026-11-24 14:14:14.127: [INFO] OnDoneLoading sync enabled: 0
+2026-11-24 14:14:14.127: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-24 14:14:14.127: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-24 14:14:14.127: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-24 14:24:28.701: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-24 17:12:41.825: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-24 17:12:41.825: [INFO] Profiles total count: 1
+2026-11-24 17:12:41.825: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-24T13:53:42.502Z
+2026-11-24 17:12:41.825: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-24 17:12:41.825: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-24T13:53:42.502Z
+2026-11-24 17:12:41.825: [INFO] OnDoneLoading sync enabled: 0
+2026-11-24 17:12:41.825: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-24 17:12:41.825: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-24 17:12:41.825: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-24 17:17:29.107: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-25 01:42:49.467: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-25 01:42:49.467: [INFO] Profiles total count: 1
+2026-11-25 01:42:49.467: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-24T13:53:42.502Z
+2026-11-25 01:42:49.467: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-25 01:42:49.467: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-24T13:53:42.502Z
+2026-11-25 01:42:49.467: [INFO] OnDoneLoading sync enabled: 0
+2026-11-25 01:42:49.467: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-25 01:42:49.467: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-25 01:42:49.467: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-25 01:43:05.054: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-25 01:51:44.219: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-25 01:51:44.219: [INFO] Profiles total count: 1
+2026-11-25 01:51:44.219: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-25T01:43:04.736Z
+2026-11-25 01:51:44.219: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-25 01:51:44.219: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-25T01:43:04.736Z
+2026-11-25 01:51:44.219: [INFO] OnDoneLoading sync enabled: 0
+2026-11-25 01:51:44.219: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-25 01:51:44.219: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-25 01:51:44.219: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-25 01:51:46.298: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-25 02:08:57.028: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-25 02:08:57.028: [INFO] Profiles total count: 1
+2026-11-25 02:08:57.028: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-25T01:43:04.736Z
+2026-11-25 02:08:57.028: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-25 02:08:57.029: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-25T01:43:04.736Z
+2026-11-25 02:08:57.029: [INFO] OnDoneLoading sync enabled: 0
+2026-11-25 02:08:57.029: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-25 02:08:57.029: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-25 02:08:57.029: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-25 02:09:00.713: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-25 02:13:13.450: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-25 02:13:13.450: [INFO] Profiles total count: 1
+2026-11-25 02:13:13.450: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-25T01:43:04.736Z
+2026-11-25 02:13:13.450: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-25 02:13:13.450: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-25T01:43:04.736Z
+2026-11-25 02:13:13.450: [INFO] OnDoneLoading sync enabled: 0
+2026-11-25 02:13:13.450: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-25 02:13:13.450: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-25 02:13:13.450: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-25 02:13:20.402: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-25 02:24:06.534: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-25 02:24:06.534: [INFO] Profiles total count: 1
+2026-11-25 02:24:06.534: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-25T01:43:04.736Z
+2026-11-25 02:24:06.534: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-25 02:24:06.534: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-25T01:43:04.736Z
+2026-11-25 02:24:06.534: [INFO] OnDoneLoading sync enabled: 0
+2026-11-25 02:24:06.534: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-25 02:24:06.534: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-25 02:24:06.534: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-25 02:30:41.717: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-25 02:34:39.922: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-25 02:34:39.922: [INFO] Profiles total count: 1
+2026-11-25 02:34:39.922: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-25T01:43:04.736Z
+2026-11-25 02:34:39.922: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-25 02:34:39.922: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-25T01:43:04.736Z
+2026-11-25 02:34:39.922: [INFO] OnDoneLoading sync enabled: 0
+2026-11-25 02:34:39.922: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-25 02:34:39.922: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-25 02:34:39.922: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-25 03:32:40.392: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-26 12:25:18.748: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-26 12:25:18.748: [INFO] Profiles total count: 1
+2026-11-26 12:25:18.748: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-25T01:43:04.736Z
+2026-11-26 12:25:18.748: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-26 12:25:18.748: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-25T01:43:04.736Z
+2026-11-26 12:25:18.748: [INFO] OnDoneLoading sync enabled: 0
+2026-11-26 12:25:18.748: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-26 12:25:18.748: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-26 12:25:18.748: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-26 12:25:27.630: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-26 16:04:13.542: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-26 16:04:13.542: [INFO] Profiles total count: 1
+2026-11-26 16:04:13.542: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-26T12:25:27.323Z
+2026-11-26 16:04:13.542: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-26 16:04:13.542: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-26T12:25:27.323Z
+2026-11-26 16:04:13.542: [INFO] OnDoneLoading sync enabled: 0
+2026-11-26 16:04:13.542: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-26 16:04:13.542: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-26 16:04:13.542: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-26 18:05:56.282: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-27 01:45:42.077: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-27 01:45:42.077: [INFO] Profiles total count: 1
+2026-11-27 01:45:42.077: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-26T12:25:27.323Z
+2026-11-27 01:45:42.077: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-27 01:45:42.077: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-26T12:25:27.323Z
+2026-11-27 01:45:42.077: [INFO] OnDoneLoading sync enabled: 0
+2026-11-27 01:45:42.077: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-27 01:45:42.077: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-27 01:45:42.077: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-27 01:52:36.869: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-27 02:15:51.993: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-27 02:15:51.993: [INFO] Profiles total count: 1
+2026-11-27 02:15:51.993: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-27T01:52:36.555Z
+2026-11-27 02:15:51.993: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-27 02:15:51.993: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-27T01:52:36.555Z
+2026-11-27 02:15:51.993: [INFO] OnDoneLoading sync enabled: 0
+2026-11-27 02:15:51.993: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-27 02:15:51.993: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-27 02:15:51.994: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-27 02:15:56.570: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-27 02:17:21.136: [INFO] CurrentProfilePath: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-27 02:17:21.136: [INFO] Profiles total count: 1
+2026-11-27 02:17:21.136: [INFO] Profile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-27T01:52:36.555Z
+2026-11-27 02:17:21.136: [INFO] LastUsedProfileDir: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-11-27 02:17:21.136: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-11-27T01:52:36.555Z
+2026-11-27 02:17:21.136: [INFO] OnDoneLoading sync enabled: 0
+2026-11-27 02:17:21.136: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-27 02:17:21.136: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-27 02:17:21.136: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-27 03:27:35.890: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

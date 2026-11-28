@@ -1,0 +1,14 @@
+package oops.abstraction;
+
+public class Example3 {
+	
+	public static void main(String[] args) {
+		
+		Classic classic=new Classic();
+		classic.menu();
+		classic.order();
+		classic.bill();
+		
+	}
+
+}
