@@ -711,3 +711,1243 @@ user global configuration and to define the default location to store repositori
 not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
 EGit might behave differently since they see different configuration options.
 This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+!SESSION 2026-11-30 07:11:43.276 -----------------------------------------------
+eclipse.buildId=4.41.0.20260903-0719
+java.version=25.0.4.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.jee.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.jee.product
+
+!ENTRY ch.qos.logback.classic 1 0 2026-11-30 07:11:50.033
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-11-30 07:11:57.013
+!MESSAGE Logback config file: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.201.20260831-2044.xml
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-11-30 07:12:06.526
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\Lenovo'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+!SESSION 2026-11-30 09:23:43.602 -----------------------------------------------
+eclipse.buildId=4.41.0.20260903-0719
+java.version=25.0.4.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.jee.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.jee.product
+
+!ENTRY ch.qos.logback.classic 1 0 2026-11-30 09:23:50.728
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-11-30 09:24:05.210
+!MESSAGE Logback config file: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.201.20260831-2044.xml
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-11-30 09:24:14.027
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\Lenovo'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+!SESSION 2026-12-01 07:08:42.367 -----------------------------------------------
+eclipse.buildId=4.41.0.20260903-0719
+java.version=25.0.4.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.jee.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.jee.product
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-01 07:08:48.846
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-01 07:08:56.052
+!MESSAGE Logback config file: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.201.20260831-2044.xml
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-12-01 07:09:05.286
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\Lenovo'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.equinox.p2.artifact.repository 2 0 2026-12-01 07:22:43.335
+!MESSAGE No digest algorithm is available to verify download of osgi.bundle,com.microsoft.copilot.eclipse.core,0.22.0.202611250744 from repository https://azuredownloads-g3ahgwb5b8bkbxhd.b01.azurefd.net/github-copilot/.
+
+!ENTRY org.eclipse.equinox.p2.artifact.repository 2 0 2026-12-01 07:22:43.336
+!MESSAGE No digest algorithm is available to verify download of osgi.bundle,com.microsoft.copilot.eclipse.terminal.api,0.22.0.202611250744 from repository https://azuredownloads-g3ahgwb5b8bkbxhd.b01.azurefd.net/github-copilot/.
+
+!ENTRY org.eclipse.equinox.p2.artifact.repository 2 0 2026-12-01 07:22:43.338
+!MESSAGE No digest algorithm is available to verify download of osgi.bundle,com.microsoft.copilot.eclipse.branding,0.22.0.202611250744 from repository https://azuredownloads-g3ahgwb5b8bkbxhd.b01.azurefd.net/github-copilot/.
+
+!ENTRY org.eclipse.equinox.p2.artifact.repository 2 0 2026-12-01 07:22:43.339
+!MESSAGE No digest algorithm is available to verify download of osgi.bundle,com.microsoft.copilot.eclipse.ui.jobs,0.22.0.202611250744 from repository https://azuredownloads-g3ahgwb5b8bkbxhd.b01.azurefd.net/github-copilot/.
+
+!ENTRY org.eclipse.equinox.p2.artifact.repository 2 0 2026-12-01 07:22:43.340
+!MESSAGE No digest algorithm is available to verify download of osgi.bundle,com.microsoft.copilot.eclipse.ui,0.22.0.202611250744 from repository https://azuredownloads-g3ahgwb5b8bkbxhd.b01.azurefd.net/github-copilot/.
+
+!ENTRY org.eclipse.equinox.p2.artifact.repository 2 0 2026-12-01 07:22:43.342
+!MESSAGE No digest algorithm is available to verify download of org.eclipse.update.feature,com.microsoft.copilot.eclipse.feature,0.22.0.202611250744 from repository https://azuredownloads-g3ahgwb5b8bkbxhd.b01.azurefd.net/github-copilot/.
+
+!ENTRY org.eclipse.equinox.p2.artifact.repository 2 0 2026-12-01 07:22:43.343
+!MESSAGE No digest algorithm is available to verify download of osgi.bundle,com.microsoft.copilot.eclipse.core.agent.win32,0.22.0.202611250744 from repository https://azuredownloads-g3ahgwb5b8bkbxhd.b01.azurefd.net/github-copilot/.
+!SESSION 2026-12-01 07:24:28.764 -----------------------------------------------
+eclipse.buildId=4.41.0.20260903-0719
+java.version=25.0.4.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.jee.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.jee.product
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-01 07:24:39.522
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-01 07:24:50.501
+!MESSAGE Logback config file: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.201.20260831-2044.xml
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-01 07:25:01.892
+!MESSAGE [Info] Starting language server with binary lsp agent.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-01 07:25:01.895
+!MESSAGE [Info] Found native binary in fragment bundle: com.microsoft.copilot.eclipse.core.agent.win32
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-12-01 07:25:01.988
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\Lenovo'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-01 07:25:05.739
+!MESSAGE [Info] Binary agent started successfully.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:07.977
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[ripgrep] Using tmpFolder for ripgrep: C:\Users\Lenovo\.cache\pkg\72dc6f288b8f13e22da7572a55f576ac335b8402e617b8aaf91f8dbf72adf1a0
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:07.978
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[lsp] GitHub Copilot Language Server 1.541.0 initialized
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:08.186
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[certificates] Removed 10 expired certificates
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:08.187
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[UndiciFetcher] Root certificate set changed; resetting Undici dispatchers. { certificateCount: 175 }
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:08.188
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[default] Policy watcher started for GitHub Copilot Plugin
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:08.189
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] runSqliteMigration: outcome=noop apps=0 hosts=0 skipped=0
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:08.190
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolvePersistedSession: no active session editorId=eclipse pickerEnabled=false optedOut=false autoAdoptAttempted=true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:08.192
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolvePersistedSession: no active session editorId=eclipse pickerEnabled=false optedOut=false autoAdoptAttempted=true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:08.193
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store returned no session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:08.194
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store returned no session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:08.195
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolvePersistedSession: no active session editorId=eclipse pickerEnabled=false optedOut=false autoAdoptAttempted=true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:08.196
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store returned no session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:08.197
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[GithubAvailableEmbeddingTypes] Could not find any available embedding types. Error: noSession
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:08.213
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[UndiciFetcher] HTTP settings changed; resetting Undici dispatchers. {
+  proxy: 'none',
+  noProxyCount: 0,
+  proxyStrictSSL: true,
+  hasProxyAuthorization: false,
+  hasProxyKerberosServicePrincipal: false
+}
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:08.216
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolvePersistedSession: no active session editorId=eclipse pickerEnabled=false optedOut=false autoAdoptAttempted=true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:08.217
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store returned no session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:08.218
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] checkAndUpdateStatus: no session found, priming token
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:08.219
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolvePersistedSession: no active session editorId=eclipse pickerEnabled=false optedOut=false autoAdoptAttempted=true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:08.220
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store returned no session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:08.442
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[ripgrep] Resolved ripgrep path: C:\Users\Lenovo\.cache\pkg\72dc6f288b8f13e22da7572a55f576ac335b8402e617b8aaf91f8dbf72adf1a0\rg.exe
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:08.443
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[ripgrep] Set GITHUB_COPILOT_RIPGREP_PATH_OVERRIDE=C:\Users\Lenovo\.cache\pkg\72dc6f288b8f13e22da7572a55f576ac335b8402e617b8aaf91f8dbf72adf1a0\rg.exe
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:24.846
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[UndiciFetcher] Root certificate set changed; resetting Undici dispatchers. { certificateCount: 175 }
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:45.073
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store returned no session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:45.075
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolvePersistedSession: no active session editorId=eclipse pickerEnabled=false optedOut=false autoAdoptAttempted=true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:45.076
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] checkAndUpdateStatus: no session found, priming token
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:45.077
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolvePersistedSession: no active session editorId=eclipse pickerEnabled=false optedOut=false autoAdoptAttempted=true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:25:45.078
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store returned no session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:27:42.851
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] signInEditor: persisted editorId=eclipse tokenId=1 rewrite=false
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:27:42.853
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:27:42.853
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:27:43.256
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[auth] Invalid copilot token: missing token: 403 
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:27:43.967
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:27:45.379
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[CopilotMCP] MCP state changed from false to true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:27:45.384
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AutoModelService] Auto model cache cleared due to token update
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:27:45.386
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:27:45.386
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:27:45.388
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:27:45.391
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:27:45.393
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:27:45.399
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[BackgroundAgent] GitHub identity changed, clearing cached sessions {
+  hadPrevious: false,
+  hasCurrent: true,
+  cachedSessionCount: 0,
+  remoteSessionCount: 0
+}
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:27:45.466
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:27:46.293
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-01 07:27:47.048
+!MESSAGE [LS:GitHub Copilot Language Server][Error]	[default] Failed to parse /models response from CAPI: AssertError: Expected union value
+    at AssertValue (C:\snapshot\copilot-language-server-internal\dist\main.js:1755:1717)
+    at Assert (C:\snapshot\copilot-language-server-internal\dist\main.js:1755:1796)
+    at C:\snapshot\copilot-language-server-internal\dist\main.js:1755:28462
+    at C:\snapshot\copilot-language-server-internal\dist\main.js:1755:29070
+    at Array.reduce (<anonymous>)
+    at ParseValue (C:\snapshot\copilot-language-server-internal\dist\main.js:1755:28967)
+    at Object.Parse (C:\snapshot\copilot-language-server-internal\dist\main.js:1755:29317)
+    at t.parseModelsResponse (C:\snapshot\copilot-language-server-internal\dist\main.js:1755:30267)
+    at t.fetchImpl (C:\snapshot\copilot-language-server-internal\dist\main.js:1755:30882)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+  error: {
+    type: 62,
+    schema: { anyOf: [Array], [Symbol(TypeBox.Kind)]: 'Union' },
+    path: '/data/17/capabilities/type',
+    value: 'decisions',
+    message: 'Expected union value',
+    errors: [
+      [ValueErrorIterator],
+      [ValueErrorIterator],
+      [ValueErrorIterator]
+    ]
+  }
+}
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:27:47.850
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:27:47.870
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[mcpGateway] registered mount 'github' (builtin::github) at http://127.0.0.1:61233/14346d9f-14f9-4bfd-a36c-7e5288cec60c/mcp [ready]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:27:47.871
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[mcpGateway] listening on http://127.0.0.1:61233
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:04.506
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:04.507
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:04.508
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-12-01 07:29:04.510
+!MESSAGE [LS:GitHub Copilot Language Server][Warning]	[relatedFiles] unknown language java
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:04.883
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 3c2cce01-7981-4105-aabe-819136296fcc at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 368.98199999998906ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:05.383
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 7a55f81b-51f8-4eec-9302-afb9eedea944 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 395.19719999999506ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:08.049
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request ff7321fe-5715-4321-b929-9eec6c01f46c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 429.20000000001164ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:08.453
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request b16d35a0-be0d-4bac-87b4-9d21b3ac71bf at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 365.7455000000191ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:09.587
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request e0442dd7-ab93-44be-be18-6bf19609ba8f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 396.071100000001ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:09.902
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 2b51baf4-04c6-4c15-bb42-9fd3f1f43fe9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 274.6897000000172ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:11.758
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:12.650
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:14.812
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 19ce2ecc-bb60-4bc5-9c3a-ea96a631bfdd at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 410.79589999999735ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:15.412
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request e4d691ae-074f-4337-9942-dfa5f7a045a9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 309.39809999999125ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:16.772
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request bd8c880e-ceee-4c95-ac97-d406abb9568c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 864.123900000006ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:17.258
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request ebd95812-dd42-4cb5-a779-6923a0bca2c7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 341.0249999999942ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:19.693
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 6e92fb65-9bfc-47d5-9bde-f50497200c2e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 289.49220000000787ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:20.125
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 02b51abd-1cdf-46a1-8877-b6e3f74ab806 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 334.1573999999964ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:23.103
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 0bf13630-d43b-43d0-a93c-34ee8fdda124 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 409.4157000000123ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:23.507
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request c2b32269-1424-4c6b-bdc6-5701ea8074fa at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 382.84739999999874ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:23.914
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 11771034-25eb-4249-8e02-006c03bfd174 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 365.7564999999886ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:24.840
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request f3f06a5b-b09a-43e1-af5c-2ad604f7a9c7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 402.5758999999962ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:25.157
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request b529f65a-0616-485b-a2f9-7ee8735a8c3b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 290.19289999999455ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:30.122
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:30.258
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:30.465
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:32.829
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 1d195223-9744-4cab-a136-1668f9b2082f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 354.7591999999713ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:36.675
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 2833ba66-0799-49c0-b28f-343f8fb9c460 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 280.327399999951ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:37.641
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 6a462e86-46f7-4354-ad9f-443f01278ab2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 441.007500000007ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:38.045
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 855ecfb8-0e71-4add-a981-3af16cc56669 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 373.68450000003213ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:38.467
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 43df08bb-f4cf-42d8-9fc1-f3f126e9724d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 392.249599999981ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:41.413
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:41.728
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:42.757
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 931881aa-e1e5-4dc2-b02f-e8f0c96caf35 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 376.53250000003027ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:47.376
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:29:57.410
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request b5ac4d60-6129-4ced-af71-0581a6cd3f66 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 287.3434000000125ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:01.401
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request d1a99360-effa-4762-aee3-47645b057b9f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 457.4171000000206ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:01.767
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request c54eb3b9-9429-4e7d-b4a5-bafedd87188a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 299.07419999997364ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:02.928
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request f724b0fc-6d23-4a41-8f9a-6c95f6d9935b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 411.6623000000254ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:03.299
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 3773765e-1d40-4293-b7c7-e2721c99f042 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 265.29799999995157ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:03.852
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request d8fe09ee-bcd3-42d3-a2e4-14aa47a968f6 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 369.9629999999888ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:04.362
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 755ec51e-0980-4b97-8f7a-818c660a8aaa at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 328.51110000000335ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:04.825
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 12508941-81f0-4af5-8534-87854aa9a620 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 291.31119999999646ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:06.267
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 066fde5f-ecca-49de-8754-aa5505e8a8e2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 281.36959999997634ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:11.022
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request e42d98ce-1ec7-4fb7-97fa-1661f5b7671e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 372.0595999999787ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:12.246
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request baf6a38c-63f2-49b4-8637-d25857fb5c24 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 327.5993000000017ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:12.862
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request e0824661-c446-46c6-bf88-5fbb380c9d4d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 410.09740000002785ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:14.509
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:14.765
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:16.241
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request ee067ee7-95b7-473f-bba9-25e3eb1ff44b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 363.89159999997355ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:20.877
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:28.147
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetcher] Request to <https://dc.services.visualstudio.com/v2/track> failed, attempting fallback. Error [TypeError]: fetch failed
+    at Object.processResponse (C:\snapshot\copilot-language-server-internal\dist\main.js:302:32992)
+    at C:\snapshot\copilot-language-server-internal\dist\main.js:302:39339
+    at node:internal/process/task_queues:149:7
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at AsyncResource.runMicrotask (node:internal/process/task_queues:146:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+  code: 'UND_ERR_SOCKET',
+  syscall: undefined,
+  errno: undefined,
+  [cause]: SocketError: HTTP/2: "GOAWAY" frame received with code 0
+      at ClientHttp2Session.onHttp2SessionGoAway (C:\snapshot\copilot-language-server-internal\dist\main.js:213:4266)
+      at ClientHttp2Session.emit (node:events:519:28)
+      at Http2Session.onGoawayData (node:internal/http2/core:748:11) {
+    code: 'UND_ERR_SOCKET',
+    socket: {
+      localAddress: '192.168.0.100',
+      localPort: 56344,
+      remoteAddress: '20.50.88.235',
+      remotePort: 443,
+      remoteFamily: 'IPv4',
+      timeout: undefined,
+      bytesWritten: 916892,
+      bytesRead: 2339
+    }
+  }
+}
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:29.454
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetcher] UndiciFetcher failed; switching to HelixFetcher for subsequent requests.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:29.455
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetcher] Fallback fetch for <https://dc.services.visualstudio.com/v2/track> succeeded.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:39.487
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 9307b11f-493f-4f89-a392-2475819785f9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 855.0476999999955ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:43.641
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:45.527
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 734a7a1d-f8be-4c46-9254-28a48906c747 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 376.1930000000284ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:46.039
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 1cc9449c-5ebd-409d-b3db-064d8bfce729 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 375.9035000000149ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:48.291
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 6bd7d00b-4c29-4242-a3d6-d4f77be953e7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 416.609300000011ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:48.806
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request bc5178c5-90fc-4d1e-b6a6-f1fea1d29225 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 408.2761000000173ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:50.998
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 3e637a37-d840-4297-9d82-fd99ab5fd56d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 338.93599999998696ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:51.576
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 9b46414a-3a2e-46e7-99ae-91663609c433 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 480.14990000001853ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:55.566
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request d672d587-6296-4ced-8fd3-56052cd99ac1 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 438.80259999999544ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:55.930
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 34091d0c-bbfa-449a-b902-2c3e53bdf985 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 342.57640000001993ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:30:59.009
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:00.067
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:00.685
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request a26358a0-1fb7-4426-a459-17c72ff2129a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 418.82870000001276ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:05.266
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:06.303
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 9cee8a74-c4c2-44be-9947-acd73404605a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 364.53919999999925ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:07.035
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 4c1094c3-374a-422b-bc3f-bdfdfaf7e294 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 447.2858000000124ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:07.441
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 5305d031-a171-4908-8d13-0374044cf796 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 377.1693999999552ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:11.237
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 8d55959e-a2db-4dd8-8fbf-526f24ca70f8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 442.72970000002533ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:11.639
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request f3358b11-9f9f-441f-9661-29ca62937e58 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 376.79159999999683ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:12.662
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 0202939c-f03c-4413-a857-ca91d122abf1 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 339.3160000000498ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:13.073
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 740f5e12-b3d9-42d2-8b50-e91a67709fd8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 330.70249999995576ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:15.383
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 299bf325-f847-4c1c-9e47-5b7219bcc056 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 330.4967000000179ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:16.043
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 4b78d738-5d7d-4bdf-9f4c-43737ea2b236 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 364.20209999999497ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:17.278
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request b0aa5a45-8ec7-4314-bfdf-102dd870a949 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 447.51779999997234ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:17.682
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 93f2a558-4d04-4f53-934f-0f79735cac8a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 373.78529999998864ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:22.459
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:24.673
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:24.954
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:28.540
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request b1618676-1abc-4c75-abe9-af317e2923d9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 394.5484999999753ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:31.527
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request b647bd0e-13fb-4b52-8587-060566531608 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 331.01190000004135ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:33.554
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 5e171068-87da-45f0-a232-4c05acfc591f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 390.01659999997355ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:34.065
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request f7a78f95-9931-44da-8084-b698cced0522 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 357.09050000004936ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:34.579
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request b49de26e-c3d2-47bc-bee7-ec8924e6fc67 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 379.3729999999632ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:37.576
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:37.853
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:39.201
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:43.694
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 8c5ed045-def4-48ec-955c-9cd431053aa5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 417.3000999999931ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:46.054
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request b1f0a82c-6539-451a-b25c-35a0bd100b7f at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 404.37570000003325ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:48.510
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 2056882d-dcd9-48d3-9ce6-5d9f803a44d8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 398.0885000000126ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:49.019
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 1ad5dc31-6e9e-460d-a403-7faaafa326f4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 429.1505999999936ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:49.396
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 4959dc0d-b2be-4ba8-8c15-46588eda0f3e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 333.1628999999957ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:49.938
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 6f03e36a-adf1-4ae1-833b-92f6371ac60d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 400.8099999999977ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:51.782
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 942b1536-0bac-4fcc-bde6-faf8e4290dc8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 355.92379999998957ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:31:52.320
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 677a4f2b-becc-4f56-bacd-ddfce9eb6980 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 350.24399999994785ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:09.193
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 7488b018-81fd-4faa-a00c-2af28ac72e61 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 413.52999999996973ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:13.785
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:17.484
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 90a8d787-4f9b-41ad-b246-c433a5274da5 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 426.8269999999902ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:17.996
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 3937d91f-cdf5-459c-8c56-321b1e20e8a6 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 358.7953999999445ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:18.476
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request e7b966d7-249b-4d02-b1c0-4947c24eea37 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 348.2894999999553ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:20.157
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 8349a51f-f010-4053-8185-5b361c5b86c1 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 440.90220000001136ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:20.556
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 19d94693-e06c-46f2-a6ca-74a70347e5d8 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 375.0542000000132ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:22.196
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 826ac65a-5210-45fd-ba09-57004d922dfc at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 396.06829999998445ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:22.605
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 40aefd96-687d-408e-a1f9-3f220f4d4b0a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 392.7502000000095ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:23.016
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 4e46d93a-bdeb-41a3-890e-9461f7bff6fc at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 343.39809999999125ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:28.954
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request d81fcb7e-7774-488e-8b82-e5e907d28327 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 394.0119999999879ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:29.539
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:29.873
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:31.729
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 1c5b0ebb-7a6a-4ed6-b2a4-8f9e9129da63 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 418.70430000004126ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:32.845
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 963dc60d-8891-454b-8d96-923f084c39da at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 437.48519999999553ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:33.434
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request f95951f1-2f41-4e7e-b596-665c0290e07d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 421.4041000000434ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:33.975
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request a0c4258a-9813-4f72-810a-4a3744c69239 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 420.14630000002217ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:37.011
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request dbe19c95-e0ee-40f0-81cb-d644800e1ac6 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 351.1618000000017ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:37.556
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request dec80daa-58b9-4dd1-bd2b-5b03f98f9610 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 385.67989999998827ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:42.166
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:45.168
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:45.173
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:47.288
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 9e577f23-57a5-4fe3-9466-44acd37f6c3d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 418.8967999999877ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:47.679
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 4b1121d8-a613-41b8-8d0c-0f77e8cd1159 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 335.85899999999674ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:48.207
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request b7b5a407-003e-43f4-8f3d-5169e1b1c064 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 449.01250000001164ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:48.615
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 47ce331f-5db6-4fc2-845f-d213ba221209 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 380.6441000000341ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:50.464
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 3e3a233b-e48e-41cb-83fd-bb304b347fac at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 439.29099999996834ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:50.828
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request b26cb371-d812-4ce1-9284-ccc86b154b86 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 331.2575999999535ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:54.121
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request d592a27e-df33-4bed-807d-2e91823e2770 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 316.2050000000163ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:54.619
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 6fe73f7d-0231-4ae4-98ad-92807c97767c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 340.54039999999804ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:55.067
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 0f4978c4-5b6e-40c1-8784-002bed219b98 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 402.85999999998603ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:56.298
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request d6b42b47-eeb5-4671-8258-58cdaa2c4a53 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 441.3752000000095ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:56.663
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 4f788573-eebd-43a3-8da2-ddcf0120dd80 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 316.04430000000866ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:58.215
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:32:58.548
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:01.110
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 83d49075-c9c7-4f2a-8585-51c816453857 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 380.4543999999878ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:02.444
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 05d121ef-09c5-4187-bd13-7ef9e6bd74bd at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 397.96549999999115ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:05.618
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 0946a809-9c10-4661-be3a-2cc849f33ab7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 464.0341999999946ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:06.133
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 0fbaa4e3-b39b-449a-8727-89efe4dc41f9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 363.6640999999945ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:06.639
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 53030398-d32a-4183-84af-c966f7b9a380 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 399.8328999999794ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:07.766
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request bc3004e0-a4da-4586-8439-66588bfb9b76 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 449.773600000015ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:08.154
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 4b56c149-cf07-4a56-b792-cbe68478fad0 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 360.26780000003055ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:12.801
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:20.264
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 44988e19-4301-4cea-9e5a-19a0f215f47b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 410.62429999996675ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:20.640
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request f7b093dd-5b4c-4f33-b62c-6fd77a4e65d9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 366.00760000001173ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:21.486
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request eb1c3b7b-4b15-4f8b-b6c7-58707a5e35bf at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 373.52290000003995ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:23.293
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 28be9071-5cf9-41a7-948c-0bb353599b83 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 324.8684999999823ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:23.875
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 6dc28cbe-1f2d-4e25-96a6-863faffd4071 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 490.51289999997243ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:25.444
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 1638ca03-2127-48bf-a23d-140b71706dc6 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 391.77169999998296ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:30.830
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:31.115
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:34.345
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:37.468
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 12ee7391-f4d7-4c09-a6ba-64ecda2b946b at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 427.9306000000215ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:37.871
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 6d422636-318b-4266-9812-cb73936dcc25 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 378.8767999999691ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:39.303
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request cc385dd7-2095-41f0-a2ac-0baed18ad609 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 342.991800000018ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:39.676
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request d597f798-3fe1-4c6f-a7eb-3f913d84858a at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 304.061299999943ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:40.277
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 8f119aff-c822-4477-9384-9824404e059e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 321.8327000000281ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:42.499
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:42.784
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:44.965
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:49.959
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 1be87725-52ed-424d-aac6-9d06683e0076 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 405.687099999981ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:50.322
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 597b75f3-e49c-4a5f-b32e-8278a3327c09 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 331.6407000000472ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:50.942
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 39b17126-4369-4cf0-8b60-38dca86f4f9e at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 355.42519999993965ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:51.697
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 3a72e70d-68d5-4fdf-aa43-bb9adbbf4b31 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 691.0193000000436ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:52.678
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:53.021
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:33:56.015
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:03.168
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request ababb816-f2d3-4a38-a321-eba43f90e886 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 436.58089999994263ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:05.892
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request a388b8d6-d4da-4b54-94d7-29adbc85565c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 320.01210000005085ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:07.064
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request bb93026b-008c-42a9-8c17-1f671b723a5d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 409.2602000000188ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:07.572
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 6cbdce18-8cb3-4883-9d7e-fa913214f3e4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 433.5431999999564ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:08.933
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:09.205
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:12.179
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request d2e9ac29-7689-4b7b-8487-cf97797ebae2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 396.55259999993723ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:13.513
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 5cb0aa78-651b-47da-9219-55b19bc5cbe7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 348.74869999999646ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:17.251
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request fe4440a5-df33-4f26-860c-ec1c02c82670 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 331.03590000001714ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:17.808
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 19779c30-1129-48f9-a724-a174d094eb62 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 323.4259000000311ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:18.423
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 44b84bbc-615d-4bc6-b8b7-c0d569f44438 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 423.11170000000857ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:20.169
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 34e9ff9f-3bb1-4596-8c08-23fec77bca53 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 514.9609000000637ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:20.573
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 047b57ca-372a-4e4b-90cd-1db17a000202 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 384.62650000001304ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:21.354
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request cae11635-3dce-4715-bc42-a4c4f0d4c1b4 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 326.2068999999901ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:21.804
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 7c02f9fc-b471-4a2a-990e-870b68c022bf at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 383.12569999997504ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:22.415
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 6d9c13e9-ac2c-4134-9e45-db57370207e7 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 478.6515000000363ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:25.590
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 8afc55bb-e7dc-4930-a207-9d99cd0771f9 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 423.25419999996666ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:26.408
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 0a7030cb-3f2c-4d2f-852e-7fc51fb12afc at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 462.3506000000052ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:28.055
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 088cfd12-c5c3-4be0-b1c8-9f3e0fec2efd at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 431.33359999989625ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:28.559
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request c7999b1d-839e-4bf8-b14f-bdde84beae59 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 403.1896999999881ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:28.987
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 1a028982-6a2b-4dcd-a72c-c7d7fbd50979 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 371.9259000000311ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:30.550
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:30.812
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:33.072
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request aa298dab-ea73-4c76-aa64-6039f75b2e93 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 392.99890000000596ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:33.437
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 12a9ce5d-5426-4d88-8fde-3f5077ad0861 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 340.01439999998547ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:34:38.098
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:37:02.676
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 72407392-9c1b-440b-b2e5-98a167e8c61d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 756.2760000000708ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:37:03.090
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request 26c92fc3-02eb-4096-bc2a-dc4420b23119 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 365.9257000000216ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:37:05.196
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request d56d0eb2-69bc-4a5c-8c14-5b312aba21ae at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 295.1493999999948ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:37:05.645
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[fetchCompletions] Request b2dc81e8-7ebf-49f6-baa8-b42230e2b5e2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 377.64549999998417ms
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:37:10.271
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:37:17.796
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] Calling Match
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:37:18.650
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[code-referencing] No match found
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:37:45.169
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:37:45.184
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:38:53.149
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:42:45.179
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:42:45.195
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:47:45.180
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:47:45.195
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:52:45.188
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:52:45.203
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:57:45.188
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 07:57:45.204
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:02:45.188
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:02:45.205
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:07:45.191
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:07:45.204
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:12:45.204
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:12:45.211
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:17:45.209
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:17:45.212
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:22:45.216
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:22:45.219
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:27:45.230
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:27:45.231
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:32:45.238
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:32:45.240
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:37:45.251
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:37:45.252
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:42:45.240
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:42:45.254
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:47:45.248
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:47:45.264
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:52:45.249
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:52:45.277
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:57:45.251
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 08:57:45.282
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 09:02:45.264
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 09:02:45.288
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: resolved from transient session
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-01 09:07:19.276
+!MESSAGE [Info] Document is null for editor: Example4.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-01 09:07:19.277
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/Lenovo/Desktop/java/javabasics/src/collection/Example4.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-01 09:07:19.341
+!MESSAGE [Info] Document is null for editor: Example9.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-01 09:07:19.342
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/Lenovo/Desktop/java/javabasics/src/arrays/Example9.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-01 09:07:19.368
+!MESSAGE [Info] Document is null for editor: Product.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-01 09:07:19.369
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/Lenovo/Desktop/java/javabasics/src/collection/Product.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-01 09:07:19.402
+!MESSAGE [Info] Document is null for editor: Example3.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-01 09:07:19.403
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/Lenovo/Desktop/java/javabasics/src/collection/Example3.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-01 09:07:19.446
+!MESSAGE [Info] Document is null for editor: Example2.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-01 09:07:19.447
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///C:/Users/Lenovo/Desktop/java/javabasics/src/collection/Example2.java
+!SESSION 2026-12-01 18:50:33.650 -----------------------------------------------
+eclipse.buildId=4.41.0.20260903-0719
+java.version=25.0.4.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.jee.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.jee.product
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-01 18:50:45.549
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-12-01 18:50:51.110
+!MESSAGE Logback config file: C:\Users\Lenovo\Desktop\java\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.201.20260831-2044.xml
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-01 18:51:00.385
+!MESSAGE [Info] Starting language server with binary lsp agent.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-01 18:51:00.388
+!MESSAGE [Info] Found native binary in fragment bundle: com.microsoft.copilot.eclipse.core.agent.win32
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-12-01 18:51:00.418
+!MESSAGE [Info] Binary agent started successfully.
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-12-01 18:51:00.601
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\Lenovo'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:04.111
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[ripgrep] Using tmpFolder for ripgrep: C:\Users\Lenovo\.cache\pkg\72dc6f288b8f13e22da7572a55f576ac335b8402e617b8aaf91f8dbf72adf1a0
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:04.112
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[ripgrep] Resolved ripgrep path: C:\Users\Lenovo\.cache\pkg\72dc6f288b8f13e22da7572a55f576ac335b8402e617b8aaf91f8dbf72adf1a0\rg.exe
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:04.113
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[ripgrep] Set GITHUB_COPILOT_RIPGREP_PATH_OVERRIDE=C:\Users\Lenovo\.cache\pkg\72dc6f288b8f13e22da7572a55f576ac335b8402e617b8aaf91f8dbf72adf1a0\rg.exe
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:04.115
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[lsp] GitHub Copilot Language Server 1.541.0 initialized
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:04.331
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[certificates] Removed 10 expired certificates
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:04.332
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[UndiciFetcher] Root certificate set changed; resetting Undici dispatchers. { certificateCount: 175 }
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:04.333
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[default] Policy watcher started for GitHub Copilot Plugin
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:04.334
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store resolved a session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:04.335
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store resolved a session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:04.353
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[UndiciFetcher] HTTP settings changed; resetting Undici dispatchers. {
+  proxy: 'none',
+  noProxyCount: 0,
+  proxyStrictSSL: true,
+  hasProxyAuthorization: false,
+  hasProxyKerberosServicePrincipal: false
+}
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:04.355
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store resolved a session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:05.199
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[GithubAvailableEmbeddingTypes] Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:05.373
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[UndiciFetcher] Root certificate set changed; resetting Undici dispatchers. { certificateCount: 175 }
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:06.102
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AutoModelService] Auto model cache cleared due to token update
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:06.103
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[CopilotMCP] MCP state changed from false to true
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:06.113
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store resolved a session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:06.114
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store resolved a session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:06.115
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store resolved a session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:06.116
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store resolved a session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:06.118
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store resolved a session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:06.119
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[BackgroundAgent] GitHub identity changed, clearing cached sessions {
+  hadPrevious: false,
+  hasCurrent: true,
+  cachedSessionCount: 0,
+  remoteSessionCount: 0
+}
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:06.123
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store resolved a session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:06.762
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store resolved a session
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-12-01 18:51:07.617
+!MESSAGE [LS:GitHub Copilot Language Server][Error]	[default] Failed to parse /models response from CAPI: AssertError: Expected union value
+    at AssertValue (C:\snapshot\copilot-language-server-internal\dist\main.js:1755:1717)
+    at Assert (C:\snapshot\copilot-language-server-internal\dist\main.js:1755:1796)
+    at C:\snapshot\copilot-language-server-internal\dist\main.js:1755:28462
+    at C:\snapshot\copilot-language-server-internal\dist\main.js:1755:29070
+    at Array.reduce (<anonymous>)
+    at ParseValue (C:\snapshot\copilot-language-server-internal\dist\main.js:1755:28967)
+    at Object.Parse (C:\snapshot\copilot-language-server-internal\dist\main.js:1755:29317)
+    at t.parseModelsResponse (C:\snapshot\copilot-language-server-internal\dist\main.js:1755:30267)
+    at t.fetchImpl (C:\snapshot\copilot-language-server-internal\dist\main.js:1755:30882)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5) {
+  error: {
+    type: 62,
+    schema: { anyOf: [Array], [Symbol(TypeBox.Kind)]: 'Union' },
+    path: '/data/17/capabilities/type',
+    value: 'decisions',
+    message: 'Expected union value',
+    errors: [
+      [ValueErrorIterator],
+      [ValueErrorIterator],
+      [ValueErrorIterator]
+    ]
+  }
+}
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:07.981
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store resolved a session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:08.495
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[mcpGateway] registered mount 'github' (builtin::github) at http://127.0.0.1:62624/d9605aa5-cd6d-4640-b995-c52227999a62/mcp [ready]
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:51:08.496
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[mcpGateway] listening on http://127.0.0.1:62624
+
+!ENTRY com.microsoft.copilot.eclipse 4 0 2026-12-01 18:51:27.278
+!MESSAGE [Error] Connection timed out: connect
+!STACK 0
+java.net.ConnectException: Connection timed out: connect
+	at java.base/sun.nio.ch.Net.connect0(Native Method)
+	at java.base/sun.nio.ch.Net.connect(Net.java:546)
+	at java.base/sun.nio.ch.Net.connect(Net.java:535)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:585)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:284)
+	at java.base/java.net.Socket.connect(Socket.java:659)
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304)
+	at java.base/sun.security.ssl.BaseSSLSocketImpl.connect(BaseSSLSocketImpl.java:181)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:166)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:524)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:612)
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:207)
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:289)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:196)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:966)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:902)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:875)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:181)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1379)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1305)
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:223)
+	at java.base/java.net.URL.openStream(URL.java:1263)
+	at com.microsoft.copilot.eclipse.ui.chat.services.AvatarService$1.run(AvatarService.java:110)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:56:05.963
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store resolved a session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 18:56:05.981
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store resolved a session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 19:01:05.973
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store resolved a session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 19:01:05.993
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store resolved a session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 19:06:05.973
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store resolved a session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 19:06:05.995
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store resolved a session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 19:11:05.992
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store resolved a session
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-12-01 19:11:06.020
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[AuthManager] resolveSession: persisted store resolved a session

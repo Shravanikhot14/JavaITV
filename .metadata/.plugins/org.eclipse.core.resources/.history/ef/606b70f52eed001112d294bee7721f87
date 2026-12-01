@@ -1,0 +1,11 @@
+package collection;
+
+public class Example3 {
+	
+	public static void main(String[] args) {
+		
+		Product p1=new Product();
+		System.out.println(p1);
+	}
+
+}
